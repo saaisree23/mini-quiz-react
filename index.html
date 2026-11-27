@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Quiz</title>
+    <style>
+      body { margin: 0; font-family: system-ui, sans-serif; background: #eef1f6; color: #1b2437; }
+      .app { max-width: 480px; margin: 0 auto; padding: 48px 20px; }
+      h1 { margin: 0 0 6px; }
+      .progress { color: #667089; margin-bottom: 20px; }
+      .card { background: #fff; border: 1px solid #d9dfeb; border-radius: 12px; padding: 20px; }
+      .card h2 { margin: 0 0 16px; font-size: 1.2rem; }
+      .options { display: grid; gap: 8px; }
+      .option { padding: 12px; border: 1px solid #d9dfeb; border-radius: 8px; background: #fff; font: inherit; text-align: left; cursor: pointer; }
+      .option:hover:not(:disabled) { border-color: #2f4bd8; }
+      .option.correct { background: #dff3ea; border-color: #3f9a74; }
+      .option.wrong { background: #fbe3df; border-color: #d6452f; }
+      .next { margin-top: 16px; padding: 10px 16px; border: 0; border-radius: 8px; background: #2f4bd8; color: #fff; font: inherit; cursor: pointer; }
+      .score { font-size: 2rem; font-weight: 700; margin: 8px 0 16px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
